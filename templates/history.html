@@ -1,0 +1,43 @@
+<h2>Incident History</h2>
+
+
+{% if incidents %}
+
+<table border="1">
+
+<tr>
+    <th>Title</th>
+    <th>Type</th>
+    <th>Description</th>
+</tr>
+
+
+{% for incident in incidents %}
+
+<tr>
+
+<td>
+{{incident.title}}
+</td>
+
+<td>
+{{incident.incident_type}}
+</td>
+
+<td>
+{{incident.description}}
+</td>
+
+</tr>
+
+{% endfor %}
+
+
+</table>
+
+
+{% else %}
+
+<h3>No incidents found</h3>
+
+{% endif %}
